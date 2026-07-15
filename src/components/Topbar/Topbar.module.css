@@ -1,0 +1,41 @@
+.topbar {
+  background: #c90404;
+  width: 100%;
+}
+
+.topbarContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 5px clamp(1rem, 3vw, 1.25rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  width: clamp(55px, 10vw, 70px);
+}
+
+.searchBarContainer {
+  display: flex;
+  align-items: center;
+  background-color: #f0f0f0;
+  width: clamp(200px, 30%, 300px);
+  border-radius: 10px;
+  padding: 8px 12px;
+}
+
+.searchInput {
+  border: none;
+  outline: none;
+  background: none;
+  width: 100%;
+  font-size: 1rem;
+}
+
+.searchIcon {
+  font-size: 1.2rem;
+  color: #c90404;
+  cursor: pointer;
+
+}

@@ -1,0 +1,46 @@
+.footer {
+  background-color: #ffffff;
+  color: red;
+  border-top: 3px solid red;
+  padding: 20px 60px;
+}
+
+.store {
+}
+
+.store p {
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.social a {
+  color: #ff0000;
+  padding:5px;
+  border-radius: 50%;
+  text-align: center;
+}
+
+.developer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.developer a {
+  text-decoration: none;
+  color: #ffffff;
+  background-color: red;
+  padding: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 30px;
+}
