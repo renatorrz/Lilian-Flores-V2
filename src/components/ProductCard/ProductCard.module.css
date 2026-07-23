@@ -1,0 +1,53 @@
+.productCard {
+  display: flex;
+  border-radius: 0.5rem;
+  border: 1px solid transparent;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  flex-direction: column;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.productCard:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border: 1px solid #ccc;
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.productInfo {
+  padding: .8rem;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+.productTitle {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.oldPrice {
+  
+}
+
+.oldPrice span {
+  text-decoration: line-through;
+  color: #858484;
+  font-size: .9rem;
+}
+
+.newPrice {
+  font-weight: bold;
+}

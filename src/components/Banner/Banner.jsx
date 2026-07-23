@@ -9,7 +9,7 @@ const Banner = () => {
       <div className={styles.overlay}></div>
 
       <div className={styles.bannerContent}>
-        <h1>Bem-vindo à Lilian Flores</h1>
+        <h1>Lilian Flores</h1>
         <p>Flores e presentes para quem você ama</p>
       </div>
 
