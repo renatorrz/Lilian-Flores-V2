@@ -36,3 +36,8 @@
   gap: .4rem;
   overflow-x: auto;
 }
+
+.productLink {
+  text-decoration: none;
+  color: inherit;
+}
