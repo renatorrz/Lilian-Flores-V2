@@ -1,5 +1,5 @@
 .mostSales {
-  max-width: 1400px;
+  max-width: 1000px;
   margin: 0 auto;
   background-color: #fff;
   border-radius: 1rem;
@@ -18,6 +18,10 @@
 .header h2 {
   color: #222;
   margin-bottom: .2rem;
+}
+
+.header p {
+  color: #444;
 }
 
 .fireIcon {
