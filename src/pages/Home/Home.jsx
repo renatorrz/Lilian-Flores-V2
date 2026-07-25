@@ -4,6 +4,7 @@ import { Outlet } from "react-router-dom";
 import Banner from "../../components/Banner/Banner";
 import { getProducts } from "../../services/productsService";
 import MostSales from "../../components/MostSales/MostSales";
+import Categories from "../../components/Categories/Categories";
 
 const Home = () => {
   const [products, setProducts] = useState([]);
@@ -22,10 +23,15 @@ const Home = () => {
     loadProducts();
   }, []);
 
+  const categories = [...new Set(products.map(product => product.category))]
+
   return (
     <>
       <Banner />
       <MostSales products={products} />
+      {categories.map(category => (
+        <Categories key={category} category={category} products={products}/>
+      ))}
     </>
   );
 };
