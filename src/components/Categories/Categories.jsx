@@ -43,7 +43,7 @@ const Categories = ({ category, products }) => {
                 <SwiperSlide key={product.id}>
                   <Link
                     className={styles.productLink}
-                    to={`/product/${product.id}`}
+                    to={`/product/${product.slug}`}
                   >
                     <ProductCard product={product} />
                   </Link>

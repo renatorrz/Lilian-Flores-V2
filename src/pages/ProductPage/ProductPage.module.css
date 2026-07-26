@@ -1,0 +1,180 @@
+.productContent {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fff;
+  display: flex;
+}
+
+.productGallery {
+  width: 40%;
+  margin-right: 20px;
+}
+
+/* .productInfoActions {
+  width: 60%;
+  display: flex;
+  border-left: 1px solid #ccc;
+  padding-left: 20px;
+} */
+
+.productInfo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.productTitle {
+  font-size: clamp(1rem, 2.5vw, 2rem);
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.swiperSlide img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.productPrice {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 5px;
+}
+
+.oldPrice {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 1rem;
+}
+
+.currentPrice {
+  color: #000;
+  font-size: clamp(1rem, 3vw, 1.25rem);
+  font-weight: bold;
+}
+
+.productAvailable {
+  color: #00aa0e;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+  font-size: .875rem;
+}
+
+.productUnavailable {
+  color: #aa0000;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+  font-size: .875rem;
+}
+
+.productDescription {
+  font-size: clamp(0.875rem, 2.5vw, 1rem);
+  line-height: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.productActions {
+  flex: 1;
+  padding: 20px;
+}
+
+.productFeatures {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.productFeatures li {
+  display: flex;
+  align-items: center;
+  font-size: .8rem;
+  gap: 5px;
+}
+
+.productFeatures p {
+  font-weight: bold;
+}
+
+.featureIcon {
+  color: red;
+  font-size: .8rem;
+}
+
+.paymentContainer {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 20px;
+  width: fit-content;
+}
+
+.paymentText {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #333;
+  font-size: 0.875rem;
+  margin-bottom: 10px;
+}
+
+.paymentOptions {
+  display: flex;
+  gap: 15px;
+  color: #333;
+}
+
+.paymentOption {
+  display: flex;
+  gap: 5px;
+  font-weight: bold;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.actions button {
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  transition: 0.3s;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.buyButton {
+  background-color: #22a11e;
+  color: #fff;
+}
+
+.addToCartButton {
+  background-color: #ffeaea;
+  color: #000;
+}
+
+@media(max-width: 460px) {
+  .productContent {
+    flex-direction: column;
+  }
+
+  .productGallery {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+
+  .productInfo {
+    width: 100%;
+  }
+}
