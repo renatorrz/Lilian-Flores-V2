@@ -11,7 +11,6 @@ const SimpleLayout = () => {
       <div className={styles.mainContent}>
         <Outlet />
       </div>
-      <Footer />
     </div>
   )
 }

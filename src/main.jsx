@@ -7,6 +7,7 @@ import MainLayout from './layouts/MainLayout.jsx'
 import ProductPage from './pages/ProductPage/ProductPage.jsx'
 import SimpleLayout from './layouts/SimpleLayout.jsx'
 import LoginPage from './pages/LoginPage/LoginPage.jsx'
+import RegisterPage from './pages/RegisterPage/RegisterPage.jsx'
 
 const router = createBrowserRouter([
   {
@@ -27,7 +28,11 @@ const router = createBrowserRouter([
     children: [
       {
         path: "/login",
-        element: <LoginPage />
+        element: <LoginPage />      
+      },
+      {
+        path: "/register",
+        element: <RegisterPage />
       }
     ]
   }

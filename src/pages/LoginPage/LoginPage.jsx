@@ -8,6 +8,10 @@ import { Link } from "react-router-dom";
 const LoginPage = () => {
   const [showPassword, setShowPassword] = useState(false);
 
+  const handleSubmit = (e) => {
+    e.preventDefault()
+  }
+
   return (
     <div className={styles.loginContent}>
       <h1>Entrar</h1>
@@ -38,6 +42,9 @@ const LoginPage = () => {
         <button className={styles.submitBtn} type="submit">
           Entrar
         </button>
+        <p>
+          Não tem uma conta? <Link to="/register">Cadastre-se</Link>
+        </p>
       </form>
     </div>
   );
