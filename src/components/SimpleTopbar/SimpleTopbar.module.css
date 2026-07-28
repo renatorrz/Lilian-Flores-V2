@@ -1,0 +1,25 @@
+.topbar {
+  background: #d40000;
+  width: 100%;
+}
+
+.topbarContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 5px clamp(1rem, 3vw, 1.25rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo {
+  width: clamp(55px, 10vw, 70px);
+}
+
+.logoLink {
+  text-decoration: none;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

@@ -5,6 +5,8 @@ import { createBrowserRouter, RouterProvider, Route } from 'react-router-dom'
 import Home from './pages/Home/Home.jsx'
 import MainLayout from './layouts/MainLayout.jsx'
 import ProductPage from './pages/ProductPage/ProductPage.jsx'
+import SimpleLayout from './layouts/SimpleLayout.jsx'
+import LoginPage from './pages/LoginPage/LoginPage.jsx'
 
 const router = createBrowserRouter([
   {
@@ -20,6 +22,15 @@ const router = createBrowserRouter([
       }
     ],
   },
+  {
+    element: <SimpleLayout />,
+    children: [
+      {
+        path: "/login",
+        element: <LoginPage />
+      }
+    ]
+  }
 ]);
 
 createRoot(document.getElementById('root')).render(

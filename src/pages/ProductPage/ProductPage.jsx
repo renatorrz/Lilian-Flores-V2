@@ -63,7 +63,9 @@ const ProductPage = () => {
               <CgUnavailable className={styles.unavailableIcon} /> Indisponível
             </p>
           )}
+
           <p className={styles.productDescription}>{product.description}</p>
+
           {product.features && (
             <ul className={styles.productFeatures}>
               <p>Características:</p>
@@ -86,10 +88,12 @@ const ProductPage = () => {
                 R${product.price.toFixed(2)}
               </span>
             </div>
+            
             <p className={styles.paymentText}>
               <IoShieldCheckmarkOutline className={styles.paymentIcon} />
               Compra Segura
             </p>
+
             <div className={styles.paymentOptions}>
               <div className={styles.paymentOption}>
                 <FaPix />
